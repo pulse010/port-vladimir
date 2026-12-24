@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://c8pxv0y52t8do"]
+
+[ext_resource type="PackedScene" uid="uid://dd5n7vi6h7g74" path="res://scenes/high_level_network_player.tscn" id="3_f6iag"]
+
+[node name="Test2d" type="Node2D" unique_id=1973788516]
+
+[node name="HighLevelNetworkPlayer" parent="." unique_id=1205191545 instance=ExtResource("3_f6iag")]
+position = Vector2(154, 139)
+motion_mode = 1
